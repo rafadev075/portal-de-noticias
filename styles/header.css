@@ -4,5 +4,9 @@ header ul {
   /* justify-content: space-between; */
 }
 
+ul {
+  font: var(-);
+}
+
 
 
