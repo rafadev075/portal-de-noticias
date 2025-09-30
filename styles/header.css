@@ -1,12 +1,29 @@
 header ul {
   display: flex;
   list-style: none;
-  /* justify-content: space-between; */
+  justify-content: space-between;
 }
 
-ul {
-  font: var(-);
+.container {
+  padding-block: 24px;
 }
+
+.buscar {
+  gap: 8px;
+} 
+
+.menu {
+  gap: 8px;
+}
+
+.secondary {
+  gap: 32px;
+  padding-block: 24px;
+  
+  
+  
+}
+
 
 
 
