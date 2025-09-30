@@ -27,6 +27,7 @@ body {
   
 }
 
+
 a {
   text-decoration: none;
   color: inherit;
@@ -40,9 +41,17 @@ h1, h2, h3 {
   font: inherit;
 }
 
-.container {
-  /* width: 1280px; */
-  /* height: 1986px; */
-  padding-inline: 40px;
+ .container {
+  max-width: 1280px;
+  padding-inline: 32px; 
   margin-inline: auto;
+} 
+
+
+.grid {
+  display: grid;
+}
+
+.grid-col {
+  grid-auto-flow: column;
 }

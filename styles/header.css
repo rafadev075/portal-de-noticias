@@ -1,27 +1,32 @@
-header ul {
+#primary {
+  margin: auto;
+  padding-block: 20px;
+ 
+  div:nth-child(2) {
+  margin-inline: auto;
+}
+
+  div:nth-child(3) {
+  justify-self: end;
+}
+
+
+}
+
+div {
   display: flex;
-  list-style: none;
+  /* align-items: center; */
+  gap: 8px;
+}
+
+
+#secondary {
+  /* gap: 32px; */
+  margin: auto;
+  padding-block: 14px;
+  border: solid 1px var(--stroke-color);
+  border-inline: none;
   justify-content: space-between;
-}
-
-.container {
-  padding-block: 24px;
-}
-
-.buscar {
-  gap: 8px;
-} 
-
-.menu {
-  gap: 8px;
-}
-
-.secondary {
-  gap: 32px;
-  padding-block: 24px;
-  
-  
-  
 }
 
 
