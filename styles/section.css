@@ -7,7 +7,7 @@
   }
 
   .card {
-    border-radius: 5px;
+    border-radius: 4px;
     position: relative;
     overflow: hidden;
     
@@ -24,6 +24,10 @@
     position: absolute;
     bottom: 0;
     padding: 24px;
+
+    &:has(.text-h3){
+      padding: 12px;
+    }
     
     h2 {
       margin-top: 8px;
