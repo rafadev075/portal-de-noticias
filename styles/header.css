@@ -10,14 +10,14 @@
   justify-self: end;
 }
 
-
-}
-
-div {
+div  {
   display: flex;
   /* align-items: center; */
   gap: 8px;
 }
+}
+
+
 
 
 #secondary {

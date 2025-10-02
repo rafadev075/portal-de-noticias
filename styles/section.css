@@ -89,4 +89,23 @@ section header {
     margin-top: 4px;
     font-weight: 800;
   }
+
+  
 }
+
+#ia {
+    
+    div>img {
+      width: 176px;
+      height: 176px;
+    }
+
+    
+  }
+
+  #more {
+    div>img {
+      width: 72px;
+      height: 72px;
+    }
+  }
