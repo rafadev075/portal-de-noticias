@@ -33,5 +33,10 @@
       margin-top: 8px;
     }
   }
+
+  #wekly {
+   padding-inline: 12px; 
+    justify-content: space-between;
+  }
 }
 
